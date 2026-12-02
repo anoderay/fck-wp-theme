@@ -31,6 +31,7 @@
 	--fck-card-dark: var(--wp--preset--color--accent-5, #191c21);
 	--fck-gray-light: var(--wp--preset--color--accent-6, #c9ccd8);
 	--fck-ink: var(--wp--preset--color--ink, #070a13);
+	--fck-red: var(--wp--preset--color--accent-7, #7b2418);
 
 	--fck-font: var(--wp--preset--font-family--inter, 'Inter', system-ui, sans-serif);
 	--fck-font-head: var(--wp--preset--font-family--archivo, 'Archivo', 'Inter', system-ui, sans-serif);
@@ -777,7 +778,7 @@ h6 {
    gekürzte Auszug. Lange Zeilen werden per CSS mit … abgeschnitten. */
 .fck-ankuendigung.fck-section {
 	padding-block: clamp(0.35rem, 1vw, 0.6rem);
-	background: var(--fck-navy);
+	background: var(--fck-red);
 	color: var(--fck-white);
 }
 .fck-ankuendigung > .fck-ankuendigung__inner {
@@ -823,7 +824,7 @@ h6 {
 .fck-ankuendigung__text {
 	flex: 1;
 	min-width: 0;
-	color: var(--fck-gray-light);
+	color: var(--fck-white);
 	font-weight: 400;
 	overflow: hidden;
 	text-overflow: ellipsis;

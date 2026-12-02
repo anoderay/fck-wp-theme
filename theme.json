@@ -48,6 +48,11 @@
 					"slug": "ink",
 					"name": "Hero-Schwarz",
 					"color": "#070A13"
+				},
+				{
+					"slug": "accent-7",
+					"name": "Rot (Ankündigung)",
+					"color": "#7B2418"
 				}
 			]
 		},
